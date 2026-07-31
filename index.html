@@ -1,242 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pooja S. S. — AI & Robotics | Portfolio</title>
-  <meta name="description" content="Pooja S. S. — Computer Science student specializing in AI, ML, Robotics and IoT. Projects, experience, and contact." />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
-    .container-max { max-width: 1100px; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Pooja S. S., a Computer Science student focused on AI, machine learning, robotics, and IoT.">
+  <title>Pooja S. S. | AI, Robotics & IoT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="bg-gray-50 text-gray-800">
-  <header class="bg-white shadow-sm sticky top-0 z-40">
-    <div class="container-max mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#home" class="text-lg font-semibold">Pooja S. S.</a>
-      <nav class="hidden md:flex gap-6 text-sm items-center">
-        <a href="#projects" class="hover:text-sky-600">Projects</a>
-        <a href="#skills" class="hover:text-sky-600">Skills</a>
-        <a href="#experience" class="hover:text-sky-600">Experience</a>
-        <a href="#achievements" class="hover:text-sky-600">Achievements</a>
-        <a href="#contact" class="hover:text-sky-600">Contact</a>
-        <a href="/resume.pdf" class="ml-4 inline-block bg-sky-600 text-white px-4 py-2 rounded-md text-sm">Download CV</a>
-      </nav>
-      <button id="menuBtn" class="md:hidden p-2 rounded bg-gray-100">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14a1 1 0 00 0-2H3a1 1 0 000 2zm14 6H3a1 1 0 100 2h14a1 1 0 100-2zm0 6H3a1 1 0 100 2h14a1 1 0 100-2z" clip-rule="evenodd"/></svg>
-      </button>
-    </div>
+<body>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Pooja S. S. home">PSS<span>.</span></a>
+    <button class="menu-button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a class="nav-github" href="https://github.com/poojass2109" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
   </header>
 
-  <main class="container-max mx-auto px-6 py-12" id="home">
-    <!-- HERO -->
-    <section class="grid md:grid-cols-2 gap-8 items-center">
-      <div>
-        <p class="text-sm uppercase text-slate-500">Hello — I'm</p>
-        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mt-2">Pooja S. S.</h1>
-        <p class="text-lg text-slate-700 mt-3 max-w-xl">AI & Robotics Enthusiast · B.Tech CSE · Building reliable, human-centric automation systems. Experience in IoT, neural networks, and full-stack prototypes.</p>
-
-        <div class="mt-6 flex gap-3">
-          <a href="#projects" class="inline-block bg-slate-800 text-white px-5 py-3 rounded-md text-sm">View Projects</a>
-          <a href="/resume.pdf" class="inline-block border border-slate-200 px-5 py-3 rounded-md text-sm">Download Resume</a>
-        </div>
-
-        <ul class="mt-6 text-sm text-slate-600 space-y-2">
-          <li><strong>Education:</strong> B.Tech Computer Science (SRMIST Ramapuram) — Class of 2027</li>
-          <li><strong>Focus Areas:</strong> AI/ML, Robotics, IoT, Wireless Systems</li>
-          <li><strong>Leadership:</strong> SlugNPlug — Technical Events & Club Lead</li>
-        </ul>
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="kicker">COMPUTER SCIENCE STUDENT · CHENNAI, INDIA</p>
+        <h1>I build intelligent systems for the <em>real world.</em></h1>
+        <p class="intro">I'm Pooja S. S., an aspiring AI and robotics engineer interested in turning research ideas into reliable, human-centred prototypes.</p>
+        <div class="hero-actions"><a class="button" href="#projects">Explore my work</a><a class="simple-link" href="#contact">Let's connect <span>→</span></a></div>
       </div>
+      <div class="hero-art" aria-label="PSS monogram"><span>P</span><span>S</span><span>S</span><i></i><b></b></div>
+    </section>
 
-      <div class="flex justify-center md:justify-end">
-        <div class="w-64 h-64 rounded-xl overflow-hidden shadow-lg bg-gradient-to-br from-slate-100 to-white flex items-center justify-center">
-          <img src="/images/pooja-headshot.jpg" alt="Pooja S. S." class="object-cover w-full h-full">
-        </div>
+    <section class="highlights">
+      <div><strong>2027</strong><span>B.Tech CSE<br>SRMIST Ramapuram</span></div>
+      <div><strong>AI / ML</strong><span>Neural networks<br>& intelligent systems</span></div>
+      <div><strong>IoT</strong><span>Sensors, Raspberry Pi<br>& connected devices</span></div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="kicker">01 / ABOUT</p>
+      <div class="about-grid"><h2>Curious by nature. Practical by design.</h2><div><p>I enjoy working across the full path from sensor-level data collection to model deployment. Whether I'm prototyping a smart device, designing a database, or training a model, I care about making technology useful and understandable.</p><div class="facts"><span>Python · C · C++ · Java</span><span>Machine Learning · Neural Networks</span><span>Raspberry Pi · Arduino · MQTT</span><span>SQL · Git · Linux</span></div></div></div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-heading"><div><p class="kicker">02 / SELECTED WORK</p><h2>Projects with purpose.</h2></div><a class="simple-link" href="https://github.com/poojass2109" target="_blank" rel="noopener">See GitHub <span>↗</span></a></div>
+      <div class="project-grid">
+        <article class="project featured"><p class="project-number">01</p><div><p class="tag">Raspberry Pi · Python · Flask · MQTT</p><h3>IoT-Based<br>Smart Mirror</h3><p>A modular smart mirror with personalised weather, calendar, health, and voice-activated widgets for the connected home.</p><ul><li>Lead developer & system architect</li><li>Designed and tested a modular widget system</li></ul></div></article>
+        <article class="project"><p class="project-number">02</p><div><p class="tag">MySQL · Python · REST API</p><h3>Personal Fitness Tracker</h3><p>A full-stack tracker for workouts, nutrition, and progress, backed by an extensible relational database.</p><ul><li>Database & backend development</li><li>CSV-ready progress reports</li></ul></div></article>
+        <article class="project"><p class="project-number">03</p><div><p class="tag">DBMS · SQL · Team Project</p><h3>Pet Adoption Management</h3><p>A workflow system for profiles, pet records, matching, and administrative management.</p><ul><li>Team lead & database designer</li><li>Selected for department demo</li></ul></div></article>
+        <article class="project"><p class="project-number">04</p><div><p class="tag">Python · TensorFlow · PyTorch</p><h3>Neural Network Experiments</h3><p>A collection of classification, transfer-learning, and object-detection studies.</p><ul><li>Model design & evaluation</li><li>Documented experiment outcomes</li></ul></div></article>
       </div>
     </section>
 
-    <!-- SKILLS + SUMMARY -->
-    <section class="mt-12 grid md:grid-cols-3 gap-8">
-      <div class="md:col-span-2 bg-white p-6 rounded-xl shadow">
-        <h3 class="text-xl font-semibold">About</h3>
-        <p class="mt-3 text-slate-700">I am a motivated Computer Science student with a focus on AI, Machine Learning and Robotics. I enjoy transforming research ideas into working prototypes — from sensor-level data collection to model deployment. I have led campus tech initiatives, conducted community workshops, and prototyped multiple IoT solutions.</p>
-
-        <div class="mt-4 grid grid-cols-2 gap-3 text-sm text-slate-600">
-          <div><strong>Location:</strong> Chennai, India</div>
-          <div><strong>Availability:</strong> Internships / Projects</div>
-          <div><strong>Resume:</strong> Downloadable PDF</div>
-          <div><strong>Languages:</strong> English, Tamil</div>
-        </div>
-      </div>
-
-      <aside class="bg-white p-6 rounded-xl shadow">
-        <h4 class="text-lg font-semibold">Core Skills</h4>
-        <ul class="mt-3 space-y-2 text-sm text-slate-700">
-          <li>Python · C · C++ · Java</li>
-          <li>Machine Learning · Neural Networks</li>
-          <li>IoT · Raspberry Pi · Arduino</li>
-          <li>SQL · Database Design</li>
-          <li>Git · Linux · VS Code</li>
-        </ul>
-      </aside>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="mt-12">
-      <div class="flex items-center justify-between">
-        <h2 class="text-2xl font-semibold">Selected Projects</h2>
-        <a href="#" class="text-sm text-sky-600">View all on GitHub →</a>
-      </div>
-
-      <div class="mt-6 grid md:grid-cols-2 gap-6">
-        <!-- Project Card 1 -->
-        <article class="bg-white rounded-xl p-5 shadow">
-          <h3 class="font-semibold text-lg">IoT-Based Smart Mirror</h3>
-          <p class="text-sm text-slate-600 mt-2">Raspberry Pi, Python, Flask, MQTT, Sensors</p>
-          <p class="mt-3 text-slate-700 text-sm">Prototype smart mirror providing personalized widgets (weather, calendar, health tips) with voice activation and modular widgets for quick prototyping in smart home contexts.</p>
-          <ul class="mt-3 text-xs text-slate-600">
-            <li><strong>Role:</strong> Lead developer & system architect</li>
-            <li><strong>Outcome:</strong> Working prototype with modular widget system; documented design & test logs.</li>
-          </ul>
-          <div class="mt-4 flex gap-3">
-            <a href="#" class="text-sm border px-3 py-2 rounded">Code</a>
-            <a href="#" class="text-sm border px-3 py-2 rounded">Demo</a>
-          </div>
-        </article>
-
-        <!-- Project Card 2 -->
-        <article class="bg-white rounded-xl p-5 shadow">
-          <h3 class="font-semibold text-lg">Personal Fitness Tracker (DBMS)</h3>
-          <p class="text-sm text-slate-600 mt-2">MySQL, Python, REST API</p>
-          <p class="mt-3 text-slate-700 text-sm">A full-stack project to track workouts, nutrition logs and progress. Designed relational schema, APIs and a basic dashboard for visualizing progress.</p>
-          <ul class="mt-3 text-xs text-slate-600">
-            <li><strong>Role:</strong> Database & Backend</li>
-            <li><strong>Outcome:</strong> Clean schema for extensible tracking and exportable CSV reports.</li>
-          </ul>
-          <div class="mt-4 flex gap-3">
-            <a href="#" class="text-sm border px-3 py-2 rounded">Code</a>
-            <a href="#" class="text-sm border px-3 py-2 rounded">Report</a>
-          </div>
-        </article>
-
-        <!-- Project Card 3 -->
-        <article class="bg-white rounded-xl p-5 shadow">
-          <h3 class="font-semibold text-lg">Pet Adoption Management</h3>
-          <p class="text-sm text-slate-600 mt-2">DBMS, SQL, Team Project</p>
-          <p class="mt-3 text-slate-700 text-sm">A project to manage pet adoption workflows including user profiles, pet records, matching algorithm and admin dashboards.</p>
-          <ul class="mt-3 text-xs text-slate-600">
-            <li><strong>Role:</strong> Team lead & DB designer</li>
-            <li><strong>Outcome:</strong> Final project selected for department demo.</li>
-          </ul>
-          <div class="mt-4 flex gap-3">
-            <a href="#" class="text-sm border px-3 py-2 rounded">Code</a>
-            <a href="#" class="text-sm border px-3 py-2 rounded">Report</a>
-          </div>
-        </article>
-
-        <!-- Project Card 4 -->
-        <article class="bg-white rounded-xl p-5 shadow">
-          <h3 class="font-semibold text-lg">Neural Network Mini-Projects</h3>
-          <p class="text-sm text-slate-600 mt-2">TensorFlow / PyTorch, Python</p>
-          <p class="mt-3 text-slate-700 text-sm">Several small models covering classification tasks, transfer learning, and a small object-detection prototype used in a campus demo.</p>
-          <ul class="mt-3 text-xs text-slate-600">
-            <li><strong>Role:</strong> Model design & evaluation</li>
-            <li><strong>Outcome:</strong> Improved baseline models with documented experiments.</li>
-          </ul>
-          <div class="mt-4 flex gap-3">
-            <a href="#" class="text-sm border px-3 py-2 rounded">Notebooks</a>
-            <a href="#" class="text-sm border px-3 py-2 rounded">Results</a>
-          </div>
-        </article>
+    <section id="experience" class="section experience">
+      <p class="kicker">03 / EXPERIENCE & IMPACT</p>
+      <div class="timeline">
+        <article><span>2025</span><div><h3>Technical Lead · SlugNPlug</h3><p>Organised the “Build with AI” rapid innovation challenge and coordinated mentors, judges, logistics, and more than 100 participants.</p></div></article>
+        <article><span>Community</span><div><h3>Volunteer Intern · Uthirathin Uthavigal</h3><p>Delivered digital-awareness and phone-literacy workshops reaching more than 1,000 students.</p></div></article>
+        <article><span>Achievement</span><div><h3>Guinness World Record Participant</h3><p>Recognised for an uninterrupted classical dance performance of Thirukural.</p></div></article>
       </div>
     </section>
 
-    <!-- Experience & Leadership -->
-    <section id="experience" class="mt-12 grid md:grid-cols-2 gap-6">
-      <div class="bg-white p-6 rounded-xl shadow">
-        <h3 class="text-xl font-semibold">Experience & Leadership</h3>
-        <div class="mt-4 text-sm text-slate-700 space-y-4">
-          <div>
-            <h4 class="font-medium">SlugNPlug — Technical Lead (2025)</h4>
-            <p class="text-xs text-slate-600">Organized Build with AI: Rapid Innovation Challenge; coordinated logistics, mentors & judges for 100+ participants.</p>
-          </div>
-          <div>
-            <h4 class="font-medium">Uthirathin Uthavigal — Volunteer Intern</h4>
-            <p class="text-xs text-slate-600">Ran digital & phone awareness workshops reaching over 1,000+ students. Led sessions on menstrual hygiene & digital literacy.</p>
-          </div>
-        </div>
-      </div>
-
-      <aside class="bg-white p-6 rounded-xl shadow">
-        <h4 class="text-lg font-semibold">Certifications & Coursework</h4>
-        <ul class="mt-3 text-sm text-slate-700 space-y-2">
-          <li>Machine Learning — Coursera (Andrew Ng)</li>
-          <li>Neural Networks & Deep Learning — Coursera</li>
-          <li>IoT for Smart Systems — NPTEL</li>
-          <li>Data Analytics with Python — IBM</li>
-        </ul>
-      </aside>
+    <section id="contact" class="contact section">
+      <p class="kicker">04 / CONTACT</p><h2>Have an idea worth building?</h2><p>I'm open to internships, collaborations, and learning opportunities in AI, robotics, and software development.</p>
+      <div class="contact-actions"><a class="button" href="https://github.com/poojass2109" target="_blank" rel="noopener">Visit my GitHub</a><a class="simple-link" href="#home">Back to top <span>↑</span></a></div>
+      <p class="contact-note">Add your email address and LinkedIn profile here before sharing this portfolio with recruiters.</p>
     </section>
-
-    <!-- Achievements -->
-    <section id="achievements" class="mt-12">
-      <h2 class="text-2xl font-semibold">Achievements</h2>
-      <div class="mt-4 grid md:grid-cols-3 gap-4">
-        <div class="bg-white p-4 rounded-xl shadow text-sm">
-          <p class="font-semibold">Guinness World Record</p>
-          <p class="text-slate-600 mt-2">Recognized for an uninterrupted classical dance performance of Thirukural.</p>
-        </div>
-        <div class="bg-white p-4 rounded-xl shadow text-sm">
-          <p class="font-semibold">Hackathons & Competitions</p>
-          <p class="text-slate-600 mt-2">Participated & placed in multiple campus hackathons (AI & Web tracks).</p>
-        </div>
-        <div class="bg-white p-4 rounded-xl shadow text-sm">
-          <p class="font-semibold">Community Impact</p>
-          <p class="text-slate-600 mt-2">Led technical awareness sessions for >1,000 students via NGO initiatives.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="mt-12 bg-white p-8 rounded-xl shadow">
-      <div class="grid md:grid-cols-2 gap-6 items-center">
-        <div>
-          <h2 class="text-2xl font-semibold">Get in touch</h2>
-          <p class="mt-2 text-slate-600">Open to internships, collaborations and mentorship opportunities. Send a message or connect on LinkedIn.</p>
-
-          <ul class="mt-4 text-sm text-slate-700 space-y-2">
-            <li><strong>Email:</strong> <a href="mailto:pooja@example.com" class="text-sky-600">pooja@example.com</a></li>
-            <li><strong>LinkedIn:</strong> <a href="#" class="text-sky-600">linkedin.com/in/pooja-ss</a></li>
-            <li><strong>GitHub:</strong> <a href="#" class="text-sky-600">github.com/poojass</a></li>
-          </ul>
-        </div>
-
-        <form action="#" class="space-y-3">
-          <div class="grid grid-cols-1 gap-3">
-            <input class="border rounded px-3 py-2 w-full text-sm" type="text" placeholder="Your name" required />
-            <input class="border rounded px-3 py-2 w-full text-sm" type="email" placeholder="Your email" required />
-            <input class="border rounded px-3 py-2 w-full text-sm" type="text" placeholder="Subject" />
-            <textarea class="border rounded px-3 py-2 w-full text-sm" rows="4" placeholder="Message" required></textarea>
-          </div>
-          <button class="bg-slate-800 text-white px-4 py-2 rounded-md text-sm">Send Message</button>
-        </form>
-      </div>
-    </section>
-
-    <footer class="mt-12 text-center text-sm text-slate-500">
-      <p>© <span id="year"></span> Pooja S. S. — Built with Tailwind CSS</p>
-    </footer>
   </main>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const menuBtn = document.getElementById('menuBtn');
-    menuBtn.addEventListener('click', () => {
-      const nav = document.querySelector('nav');
-      nav.classList.toggle('hidden');
-    });
-  </script>
+  <footer><span>© <span data-year></span> Pooja S. S.</span><span>Designed for the next opportunity.</span></footer>
+  <script src="assets/app.js"></script>
 </body>
 </html>
